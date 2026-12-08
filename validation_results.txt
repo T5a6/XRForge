@@ -1,0 +1,5 @@
+PASS blocked_filter.json: valid schema and reachable objectives
+PASS combined_faults.json: valid schema and reachable objectives
+PASS cooling_offline.json: valid schema and reachable objectives
+PASS excessive_workload.json: valid schema and reachable objectives
+PASS four negative checks
